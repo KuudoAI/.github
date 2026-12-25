@@ -12,7 +12,7 @@ Kuudo connects Amazon Ads, AMC, SP-API, and Vendor Central to ChatGPT, Claude, C
 
 ## Products
 
-- [**Amazon Ads MCP**](https://www.kuudo.com/features/amazon-ads-mcp/) — the entire Amazon Ads stack: 711 operations across 53 services, from Sponsored Products to DSP and AMC. Open source.
+- [**Amazon Ads MCP**](https://www.kuudo.com/features/amazon-ads-mcp/) — the entire Amazon Ads stack: 817 operations across 52 services, from Sponsored Products to DSP and AMC. The open-source version has 711 operations.
 - [**Amazon Selling Partner MCP**](https://www.kuudo.com/features/amazon-selling-partner-mcp/) — the entire Selling Partner API: 304 operations across 40+ services, from Catalog and Orders to FBA and A+ Content. ([repository](https://github.com/KuudoAI/amazon-selling-partner-mcp))
 - [**Amazon Vendor Central MCP**](https://www.kuudo.com/features/amazon-vendor-central-mcp/) — every Vendor Central function: Direct Fulfillment, Retail Procurement, Data Kiosk, and analytics. ([repository](https://github.com/KuudoAI/amazon-vendor-central-mcp))
 - [**Amazon Agent Iris**](https://www.kuudo.com/features/amazon-agent-iris/) — generates, edits, and audits compliant, on-brand product images from your live listings and ads. ([repository](https://github.com/KuudoAI/amazon-agent-iris-mcp))
